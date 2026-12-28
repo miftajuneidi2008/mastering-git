@@ -1,1 +1,1 @@
-console.log("hello from home");
+console.log("hello from home page");
