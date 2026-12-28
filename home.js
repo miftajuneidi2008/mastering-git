@@ -1,2 +1,2 @@
-console.log("hello from home new component");
-console.log("scnd line");
+console.log("hello from home page component");
+console.log("second line");
